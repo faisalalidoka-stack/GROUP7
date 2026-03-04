@@ -1,0 +1,215 @@
+﻿=============================================================
+  CSC 1202: SOFTWARE DEVELOPMENT PROJECT (2026)
+  GROUP 7  WORK ALLOCATION PLAN (5 MEMBERS)
+=============================================================
+
+TEAM MEMBERS & ROLES
+-------------------------------------------------------------
+Member 1 | Project Lead + Backend Lead
+          Responsibilities: SDLC management, Django project setup,
+          Authentication & RBAC, Internship Placement Module, final integration
+
+Member 2 | Database Architect + Backend Dev
+          Responsibilities: ERD design, database modeling, PostgreSQL setup,
+          relationships & constraints, score computation logic
+
+Member 3 | Backend Dev (APIs & Workflow)
+          Responsibilities: REST APIs (DRF), supervisor review workflow,
+          state transitions, audit trail, weekly logbook endpoints
+
+Member 4 | Frontend Developer
+          Responsibilities: React setup, all UI components, role-based dashboards,
+          forms, charts, protected routes
+
+Member 5 | QA + DevOps + Documentation
+          Responsibilities: Testing (Pytest & Jest), deployment, user manual,
+          technical documentation, code quality
+
+=============================================================
+  WEEK-BY-WEEK ALLOCATION
+=============================================================
+
+WEEK 1  Introduction, SDLC & Project Setup
+-------------------------------------------------------------
+Member 1 : Lead team setup meeting; define project scope; initialize Django
+           backend project; set up Git repo with branching strategy
+Member 2 : Draft problem statement; research ILES requirements;
+           help configure Django project structure
+Member 3 : Initialize React frontend project; connect React to Django API
+           base URL; set up folder structure
+Member 4 : Design initial wireframes/mockups for all role dashboards;
+           document UI requirements
+Member 5 : Set up Git branching conventions; create README;
+           document SDLC plan for the team
+
+WEEK 2  Requirements Engineering
+-------------------------------------------------------------
+Member 1 : Write user stories for Student Intern and Admin roles;
+           define workflow states (Draft  Submitted  Reviewed  Approved)
+Member 2 : Create Django models: CustomUser, InternshipPlacement,
+           EvaluationCriteria, Evaluation
+Member 3 : Create Django models: WeeklyLog, SupervisorReview;
+           write user stories for Supervisor roles
+Member 4 : Write user stories for frontend interactions;
+           define non-functional requirements (performance, usability)
+Member 5 : Compile and review all user stories; validate completeness;
+           set up DRF Quickstart configuration
+
+WEEK 3 — Database Design & ERD  [DELIVERABLE: Proposal & ERD]
+-------------------------------------------------------------
+Member 1 : Review and approve final ERD; oversee proposal document;
+           submit deliverable
+Member 2 : Design and draw full ERD (all entities, relationships 1-M, M-M);
+           configure PostgreSQL; apply constraints (unique, required, defaults)
+Member 3 : Create workflow state diagram; implement model relationships
+           in Django ORM
+Member 4 : Create UI flow diagram for all 4 roles;
+           document frontend page structure
+Member 5 : Write and format the Proposal document;
+           compile ERD + workflow diagram into submission
+
+WEEK 4 — Authentication & RBAC
+-------------------------------------------------------------
+Member 1 : Implement Django custom user model; configure JWT authentication;
+           implement role-based permissions on API endpoints
+Member 2 : Implement DRF permission classes;
+           write serializers for user registration and login
+Member 3 : Build login/register API endpoints; implement token refresh logic
+Member 4 : Build React login/register pages; implement protected routes;
+           create role-based dashboard shells
+Member 5 : Test authentication flows; verify role restrictions work correctly;
+           document auth architecture
+
+WEEK 5 — Internship Placement Module
+-------------------------------------------------------------
+Member 1 : Implement internship assignment logic; build placement API endpoints;
+           enforce date validation rules
+Member 2 : Add database constraints to prevent overlapping placements;
+           write Django validators
+Member 3 : Write DRF serializers for Placement with validation;
+           implement list/create/update/delete endpoints
+Member 4 : Build Placement UI (Admin view to assign interns;
+           Student view to see placement details)
+Member 5 : Test placement creation, conflict detection, and date validation;
+           report bugs
+
+WEEK 6 — Weekly Logbook Module
+-------------------------------------------------------------
+Member 1 : Implement deadline enforcement logic; lock log editing after approval;
+           oversee integration
+Member 2 : Add database fields for log state, submission timestamps,
+           and locking flags
+Member 3 : Build create/edit/submit logbook API endpoints;
+           enforce Draft vs Submitted state transitions
+Member 4 : Build React weekly log form; show submission status;
+           disable editing when locked; implement deadline countdown UI
+Member 5 : Test form validation, deadline enforcement, and log state transitions;
+           document logbook module
+
+WEEK 7 — Supervisor Review Workflow
+-------------------------------------------------------------
+Member 1 : Design and enforce valid state transition rules;
+           oversee workflow integration
+Member 2 : Implement status history tracking model;
+           add audit trail logging using Django Signals
+Member 3 : Build supervisor review API (approve/reject/comment endpoints);
+           prevent invalid transitions; implement Django Signals for notifications
+Member 4 : Build supervisor review UI (list pending logs, add comments,
+           approve/reject buttons); display status history
+Member 5 : Test all workflow transitions; verify audit trail entries;
+           document review workflow
+
+WEEK 8 — Midterm Prototype Presentation  [DELIVERABLE: Midterm Prototype]
+-------------------------------------------------------------
+Member 1 : Lead integration testing; fix critical bugs; prepare and deliver
+           presentation; demonstrate authentication and dashboards
+Member 2 : Verify database integrity; fix model issues found during integration;
+           help refactor backend
+Member 3 : Fix API bugs found during integration; ensure workflow demo works
+           end-to-end; demonstrate supervisor review
+Member 4 : Fix UI bugs; ensure all role dashboards are functional for demo;
+           polish presentation views
+Member 5 : Run full integration test suite; compile bug report;
+           prepare demo environment; write progress report
+
+WEEK 9 — Evaluation & Score Computation
+-------------------------------------------------------------
+Member 1 : Define scoring formula (40% workplace + 30% academic + 30% logbook);
+           oversee implementation
+Member 2 : Implement auto-calculate total score logic in Django model save
+           override; store computed grade; prevent double submission
+Member 3 : Build evaluation API endpoints; implement EvaluationCriteria
+           serializers with validation; prevent duplicate evaluations
+Member 4 : Build evaluation form UI for academic supervisor;
+           display computed scores and grades to student
+Member 5 : Test scoring computations with edge cases; verify no duplicate
+           evaluations; document scoring logic
+
+WEEK 10 — Dashboards & Aggregation
+-------------------------------------------------------------
+Member 1 : Define dashboard data requirements for each role;
+           oversee API-to-frontend data flow
+Member 2 : Implement Django aggregation queries (counts, averages, summaries);
+           build admin statistics API
+Member 3 : Build supervisor pending-reviews API;
+           implement filtering and sorting on all list endpoints
+Member 4 : Implement all dashboard UIs using Recharts (student progress,
+           supervisor pending reviews, admin statistics); add filters
+Member 5 : Test all dashboard data accuracy; verify charts render correctly;
+           document dashboard module
+
+WEEK 11 — Testing & Validation
+-------------------------------------------------------------
+Member 1 : Review test coverage report; fix high-priority bugs;
+           final code review
+Member 2 : Write Pytest unit tests for models
+           (5+ tests: constraints, scoring, relationships)
+Member 3 : Write Pytest API tests for all endpoints
+           (5+ tests: auth, CRUD, workflow transitions)
+Member 4 : Write Jest + React Testing Library tests for all major components
+           (5 frontend tests); fix UI bugs
+Member 5 : Run full test suite; generate and submit test coverage report;
+           document known issues and resolutions
+
+WEEK 12 — Deployment & Technical Defense  [DELIVERABLE: Final System]
+-------------------------------------------------------------
+Member 1 : Lead technical defense presentation; explain system architecture,
+           ERD, and workflow; conduct code walkthrough
+Member 2 : Defend ERD and database design decisions;
+           explain score computation logic during defense
+Member 3 : Deploy backend to cloud (Render); configure production settings
+           and environment variables; final system cleanup
+Member 4 : Deploy frontend; live system demonstration during defense;
+           explain React components and routing
+Member 5 : Submit user manual + technical documentation + deployment link;
+           explain testing strategy during defense
+
+=============================================================
+  ASSESSMENT RESPONSIBILITIES
+=============================================================
+Proposal & Requirements     (10%) — Member 5 compiles; all contribute
+ERD & Workflow Design       (10%)  Member 2 (ERD) + Member 3 (workflow)
+Backend Implementation      (15%)  Member 1 + Member 2 + Member 3
+Frontend Implementation     (10%)  Member 4
+Workflow & Business Logic   (10%)  Member 1 + Member 3
+Testing & Code Quality       (5%)  Member 5
+Programming Quizzes         (10%)  Individual
+Practical Coding Exam       (40%)  Individual
+Final Presentation & Defense(10%)  All (led by Member 1)
+
+=============================================================
+  KEY DELIVERABLES
+=============================================================
+Week 3  | Proposal & Design (ERD + Workflow Diagram)
+          Owner: Member 5 compiles; Member 2 ERD; Member 3 workflow
+
+Week 8  | Midterm Prototype
+          Owner: Member 1 leads demo; all contribute
+
+Week 12 | Final System (Deployed + Documented)
+          Owner: Member 3 (backend deploy); Member 4 (frontend deploy);
+                 Member 5 (documentation)
+
+=============================================================
+  CSC 1202 | GROUP 7 | March 4, 2026
+=============================================================
